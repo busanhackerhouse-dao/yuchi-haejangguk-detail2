@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유치회관 해장국 밀키트 | 스마트스토어 상세페이지</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<style>
+:root{
+  --ink:#17110d; --ink2:#2a211b; --paper:#ffffff; --paper2:#f5f5f4; --line:#e2dfdb;
+  --gold:#c9a76b; --red:#b0261c; --mute:#65564a; --white:#ffffff;
+  --serif:'Noto Serif KR',serif; --sans:'Pretendard',-apple-system,'Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#cfc6ba}
+body{font-family:var(--sans);color:var(--ink);word-break:keep-all;-webkit-font-smoothing:antialiased}
+.page{width:860px;margin:0 auto;background:var(--paper);box-shadow:0 0 60px rgba(0,0,0,.18)}
+@media (max-width:860px){html{background:var(--paper)}.page{transform-origin:0 0}}
+.blk{position:relative;overflow:hidden}
+img{display:block;max-width:100%}
+.media img,.media video{width:100%;display:block}
+.dark{background:var(--ink);color:var(--white)}
+.cream{background:var(--paper)}
+.cream2{background:var(--paper2)}
+.pad{padding:110px 64px}
+.eyebrow{font-size:24px;letter-spacing:.32em;font-weight:700;color:var(--red);text-transform:uppercase}
+.dark .eyebrow{color:var(--gold)}
+.h2{font-family:var(--serif);font-weight:900;font-size:66px;line-height:1.28;letter-spacing:-.02em;margin-top:26px}
+.h2 em{font-style:normal;color:var(--red)}
+.dark .h2 em{color:var(--gold)}
+.lead{font-size:31px;line-height:1.7;color:var(--ink2);margin-top:34px}
+.dark .lead{color:#d8cdbd}
+.note{font-size:24px;color:var(--mute);line-height:1.6;margin-top:26px}
+.dark .note{color:#9b8d7c}
+.center{text-align:center}
+.rule{width:56px;height:4px;background:var(--red);margin:34px 0 0}
+.center .rule{margin:34px auto 0}
+.dark .rule{background:var(--gold)}
+.ph{border-radius:6px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.tag{display:inline-block;font-size:22px;font-weight:700;padding:8px 18px;border:2px solid currentColor;border-radius:40px}
+
+/* 01 HERO */
+.hero{background:var(--ink);color:var(--white);padding:0 0 90px}
+.hero-top{display:flex;justify-content:space-between;align-items:center;padding:34px 56px;font-size:22px;letter-spacing:.28em;color:var(--gold);font-weight:700;border-bottom:1px solid #3a2f26}
+.hero-photo{height:640px;position:relative}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,17,13,0) 45%,rgba(23,17,13,1) 100%)}
+.hero-copy{padding:0 56px;margin-top:-170px;position:relative;z-index:2}
+.hero-copy .brush{width:430px;filter:invert(1) sepia(.35) brightness(1.05);margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:84px;line-height:1.2;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .sub{font-size:31px;line-height:1.6;color:#d8cdbd;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin:58px 56px 0;border-top:1px solid #4a3d31;border-bottom:1px solid #4a3d31}
+.facts div{padding:30px 0;text-align:center;border-right:1px solid #4a3d31}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:var(--serif);font-size:50px;font-weight:900;color:var(--white)}
+.facts b small{font-size:26px;margin-left:2px}
+.facts span{display:block;font-size:22px;color:var(--gold);margin-top:8px;letter-spacing:.04em}
+
+/* reviews hook */
+.quote{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:38px 42px;margin-top:26px;text-align:left}
+.quote p{font-family:var(--serif);font-size:33px;line-height:1.55;font-weight:700}
+.quote p mark{background:linear-gradient(transparent 60%,rgba(201,167,107,.45) 60%);color:inherit}
+.quote .by{display:flex;justify-content:space-between;font-size:22px;color:var(--mute);margin-top:18px}
+.quote .by i{font-style:normal;color:var(--red);letter-spacing:.1em}
+
+/* who */
+.who{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
+.who div{background:var(--white);border-radius:8px;padding:34px 30px;border:1px solid var(--line)}
+.who b{display:block;font-family:var(--serif);font-size:24px;color:var(--red);font-weight:900}
+.who p{font-size:29px;line-height:1.5;margin-top:12px;font-weight:600}
+
+/* story */
+.story-photo{height:520px}
+.story-photo img{width:100%;height:100%;object-fit:cover}
+.timeline{margin-top:60px;border-left:2px solid var(--gold);padding-left:40px}
+.timeline li{list-style:none;position:relative;padding-bottom:40px}
+.timeline li::before{content:"";position:absolute;left:-49px;top:12px;width:16px;height:16px;border-radius:50%;background:var(--gold)}
+.timeline b{font-family:var(--serif);font-size:40px;color:var(--gold);font-weight:900}
+.timeline p{font-size:28px;line-height:1.55;color:#e4d9c9;margin-top:6px}
+.timeline small{display:block;font-size:21px;color:#9b8d7c;margin-top:6px}
+.founder{display:flex;gap:36px;align-items:center;margin-top:30px;background:#211912;border-radius:8px;padding:30px}
+.founder img{width:230px;border-radius:6px}
+.founder p{font-family:var(--serif);font-size:30px;line-height:1.6;color:#efe5d6}
+.founder small{display:block;font-family:var(--sans);font-size:22px;color:var(--gold);margin-top:14px}
+
+/* kitchen */
+.split2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px}
+.split2 .ph{height:560px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.stat-row div{border:1px solid #4a3d31;border-radius:8px;padding:28px 10px;text-align:center}
+.stat-row b{display:block;font-family:var(--serif);font-size:44px;font-weight:900;color:var(--gold)}
+.stat-row span{font-size:23px;color:#cdbfad}
+
+/* process grid */
+.proc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+.proc figure{background:var(--white);border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.proc figure img{height:300px;width:100%;object-fit:cover}
+.proc figcaption{padding:24px 26px 28px}
+.proc figcaption b{font-size:22px;color:var(--red);letter-spacing:.15em;font-weight:800}
+.proc figcaption p{font-size:28px;font-weight:700;margin-top:6px;line-height:1.4}
+
+/* ingredients */
+.ing-photo{height:600px}
+.ing{margin-top:-90px;position:relative;z-index:2;display:grid;gap:16px;padding:0 64px}
+.ing div{background:var(--white);border-radius:8px;padding:34px 38px;display:grid;grid-template-columns:150px 1fr;align-items:center;gap:24px;box-shadow:0 10px 30px rgba(23,17,13,.12)}
+.ing .pct{font-family:var(--serif);font-weight:900;font-size:44px;color:var(--red);line-height:1}
+.ing .pct small{display:block;font-family:var(--sans);font-size:20px;color:var(--mute);margin-top:8px;font-weight:600}
+.ing h3{font-size:33px;font-weight:800}
+.ing p{font-size:25px;color:var(--ink2);line-height:1.5;margin-top:6px}
+
+/* 700g */
+.scale-wrap{display:grid;grid-template-columns:400px 1fr;gap:44px;align-items:center;margin-top:56px}
+.scale-wrap .ph{height:600px}
+.big-num{font-family:var(--serif);font-weight:900;font-size:150px;line-height:1;color:var(--ink);letter-spacing:-.04em}
+.big-num small{font-size:60px}
+.spec-list{margin-top:30px;border-top:2px solid var(--ink)}
+.spec-list li{list-style:none;display:flex;justify-content:space-between;font-size:27px;padding:20px 0;border-bottom:1px solid var(--line)}
+.spec-list li b{font-weight:800}
+
+/* compare */
+.cmp{margin-top:56px;width:100%;border-collapse:collapse;font-size:27px;background:var(--white);border-radius:8px;overflow:hidden}
+.cmp th,.cmp td{padding:26px 20px;border-bottom:1px solid var(--line);text-align:center}
+.cmp th{background:var(--ink);color:var(--white);font-size:25px;font-weight:700}
+.cmp td:first-child{text-align:left;font-weight:700;padding-left:34px;width:34%}
+.cmp .o{color:#2e6b3a;font-weight:800}
+.cmp .x{color:var(--red);font-weight:800}
+.honest{margin-top:34px;background:#fbf1ef;border-left:6px solid var(--red);padding:30px 34px;font-size:27px;line-height:1.6}
+.honest b{color:var(--red)}
+
+/* steps */
+.steps{margin-top:56px;display:grid;gap:24px}
+.step{display:grid;grid-template-columns:330px 1fr;background:var(--white);border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.step .ph{border-radius:0;height:290px}
+.step .tx{padding:34px 36px;display:flex;flex-direction:column;justify-content:center}
+.step .n{font-family:var(--serif);font-size:24px;color:var(--red);font-weight:900;letter-spacing:.12em}
+.step h3{font-size:38px;font-weight:800;margin-top:8px}
+.step p{font-size:25px;line-height:1.55;color:var(--ink2);margin-top:12px}
+.step .min{font-family:var(--serif);color:var(--red)}
+.micro{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.micro div{border:2px solid var(--ink);border-radius:8px;padding:26px 28px}
+.micro b{font-size:27px;font-weight:800}
+.micro p{font-size:24px;line-height:1.5;margin-top:8px;color:var(--ink2)}
+.warn{margin-top:28px;background:var(--ink);color:#efe5d6;border-radius:8px;padding:32px 36px}
+.warn b{color:var(--gold);font-size:25px;letter-spacing:.12em}
+.warn li{font-size:25px;line-height:1.6;margin-top:10px;list-style:none;padding-left:30px;position:relative}
+.warn li::before{content:"";position:absolute;left:0;top:16px;width:14px;height:2px;background:var(--gold)}
+
+/* tips */
+.tip-photo{height:620px}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.tips div{background:var(--white);border-radius:8px;padding:30px 22px;text-align:center;border:1px solid var(--line)}
+.tips b{display:block;font-family:var(--serif);font-size:34px;font-weight:900}
+.tips p{font-size:23px;color:var(--ink2);margin-top:10px;line-height:1.45}
+.review-mini{margin-top:30px;font-size:25px;color:var(--mute);line-height:1.6;text-align:center}
+
+/* gift */
+.gift-tbl{width:100%;border-collapse:collapse;margin-top:50px;font-size:27px}
+.gift-tbl th{font-size:23px;color:var(--gold);font-weight:700;text-align:left;padding:0 0 16px;border-bottom:1px solid #4a3d31;letter-spacing:.06em}
+.gift-tbl td{padding:26px 0;border-bottom:1px solid #4a3d31;color:#efe5d6;line-height:1.45}
+.gift-tbl td b{font-family:var(--serif);font-size:34px;color:var(--white)}
+.order4{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:44px}
+.order4 div{background:#211912;border-radius:8px;padding:28px}
+.order4 b{font-family:var(--serif);color:var(--gold);font-size:26px}
+.order4 p{font-size:25px;line-height:1.5;color:#e4d9c9;margin-top:8px}
+
+/* options */
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:56px}
+.opt{background:var(--white);border:2px solid var(--line);border-radius:10px;overflow:hidden;position:relative}
+.opt.best{border-color:var(--red)}
+.opt .flag{position:absolute;top:18px;left:18px;background:var(--red);color:#fff;font-size:21px;font-weight:800;padding:8px 16px;border-radius:4px;z-index:2}
+.opt img{height:260px;width:100%;object-fit:cover}
+.opt .o-tx{padding:26px 28px 30px}
+.opt h3{font-size:34px;font-weight:800}
+.opt .price{font-family:var(--serif);font-size:44px;font-weight:900;margin-top:8px}
+.opt .price small{font-size:24px}
+.opt .ship{font-size:23px;margin-top:6px;color:var(--mute)}
+.opt.best .ship,.opt .ship.free{color:var(--red);font-weight:800}
+.opt .use{font-size:23px;color:var(--ink2);margin-top:12px;line-height:1.45}
+
+/* delivery */
+.deliv{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:50px}
+.deliv div{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:30px}
+.deliv b{display:block;font-size:22px;color:var(--red);letter-spacing:.12em;font-weight:800}
+.deliv p{font-size:28px;font-weight:700;line-height:1.45;margin-top:8px}
+.deliv small{display:block;font-size:22px;color:var(--mute);margin-top:8px;font-weight:500;line-height:1.5}
+
+/* review wall */
+.rv-head{display:flex;align-items:flex-end;gap:28px;margin-top:40px}
+.rv-head .score{font-family:var(--serif);font-size:120px;font-weight:900;line-height:1}
+.rv-head .stars{font-size:40px;color:var(--red);letter-spacing:.08em}
+.rv-head p{font-size:23px;color:var(--mute)}
+.rv-tags{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.rv-tags span{background:var(--ink);color:var(--white);font-size:23px;padding:12px 20px;border-radius:40px}
+.rv-tags span b{color:var(--gold)}
+.rv{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:30px 34px;margin-top:16px}
+.rv .meta{font-size:22px;color:var(--mute);display:flex;gap:16px}
+.rv .meta i{font-style:normal;color:var(--red)}
+.rv p{font-size:28px;line-height:1.55;margin-top:10px;font-weight:600}
+
+/* faq */
+.faq{margin-top:50px}
+.faq div{border-top:1px solid var(--line);padding:32px 0}
+.faq div:last-child{border-bottom:1px solid var(--line)}
+.faq h3{font-size:30px;font-weight:800;display:flex;gap:18px}
+.faq h3::before{content:"Q";font-family:var(--serif);color:var(--red)}
+.faq p{font-size:26px;line-height:1.6;color:var(--ink2);margin-top:12px;padding-left:44px}
+
+/* info table */
+.info{width:100%;border-collapse:collapse;margin-top:46px;font-size:23px;background:var(--white)}
+.info th{width:30%;background:var(--paper2);text-align:left;padding:20px 22px;border:1px solid var(--line);font-weight:700;vertical-align:top}
+.info td{padding:20px 22px;border:1px solid var(--line);line-height:1.55}
+.official{margin-top:40px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+
+/* closing */
+.closing{background:var(--ink);color:var(--white);text-align:center;padding:110px 64px 120px}
+.closing .por{width:440px;margin:0 auto;border-radius:8px;overflow:hidden}
+.closing h2{font-family:var(--serif);font-weight:900;font-size:70px;line-height:1.3;margin-top:56px}
+.closing h2 em{font-style:normal;color:var(--gold)}
+.search{display:inline-flex;align-items:center;gap:18px;margin-top:50px;background:var(--white);color:var(--ink);border-radius:60px;padding:22px 44px 22px 34px;font-size:32px;font-weight:800}
+.search i{font-style:normal;background:#03c75a;color:#fff;font-weight:900;border-radius:8px;width:48px;height:48px;display:grid;place-items:center;font-size:28px}
+.closing .chips{display:flex;gap:12px;justify-content:center;margin-top:44px;flex-wrap:wrap}
+.closing .chips span{border:1px solid #5a4a3b;color:#d8cdbd;border-radius:40px;padding:10px 20px;font-size:22px}
+
+/* video/gif blocks */
+.vblk{background:var(--ink);padding:0}
+.vblk .cap{color:#cdbfad;font-size:22px;text-align:center;padding:22px 40px 26px;letter-spacing:.02em}
+.vblk.vert{padding:60px 0 0}
+.vblk.vert video{width:500px;margin:0 auto;border-radius:10px}
+.blk-label{position:absolute;top:10px;right:10px;background:rgba(176,38,28,.92);color:#fff;font:700 14px var(--sans);padding:6px 10px;border-radius:4px;z-index:9;letter-spacing:.04em}
+body.export .blk-label{display:none}
+</style>
+</head>
+<body>
+<main class="page">
+
+<!-- B01 HERO -->
+<section class="blk hero" data-type="image" data-name="01_인트로">
+  <div class="hero-top"><span>SINCE 1976</span><span>수원 인계동 · 유치회관</span></div>
+  <div class="hero-photo"><img src="assets/img/pouch_bowl.jpg" alt="유치회관 해장국 파우치와 끓인 해장국 한 그릇"></div>
+  <div class="hero-copy">
+    <img class="brush" src="assets/img/name_brush.png" alt="유치회관">
+    <h1>줄 서서 먹던<br>그 해장국,<br>집에서 <em>8분</em></h1>
+    <p class="sub">수원 인계동에서 50년 끓여 온 해장국을<br>700g 냉동 파우치에 그대로 담았습니다.</p>
+  </div>
+</section>
+
+<!-- B02 GIF -->
+<section class="blk vblk" data-type="gif" data-file="assets/gif/hero_boil.gif">
+  <video src="assets/loop/hero_boil.mp4" poster="assets/loop/hero_boil.jpg" autoplay muted loop playsinline></video>
+</section>
+
+<!-- B03 REVIEW HOOK -->
+<section class="blk cream pad center" data-type="image" data-name="03_구매평훅">
+  <p class="eyebrow">Real Review</p>
+  <h2 class="h2">먼저 드신 분들이<br>이렇게 말씀하셨어요</h2>
+  <div class="rule"></div>
+  <div class="quote" style="margin-top:56px"><p>“집에서 <mark>인계동 줄 서서 먹던</mark> 유치회관 해장국을 먹을 수 있다니 넘 행복해요.”</p><div class="by"><span>네이버 스마트스토어 구매평</span><i>★★★★★</i></div></div>
+  <div class="quote"><p>“수원 살면서 자주 먹으러 갔는데, 지방으로 이사하면서 <mark>유치회관 맛이 너무 그리웠어요.</mark>”</p><div class="by"><span>네이버 스마트스토어 구매평</span><i>★★★★★</i></div></div>
+  <div class="quote"><p>“아버지께 보내드렸는데 <mark>고기도 많고, 양도 넉넉하다고</mark> 하세요.”</p><div class="by"><span>네이버 스마트스토어 구매평</span><i>★★★★★</i></div></div>
+  <div class="who">
+    <div><b>01</b><p>수원을 떠나와<br>그 국물이 그리운 분</p></div>
+    <div><b>02</b><p>매장 대기 줄이<br>부담스러운 분</p></div>
+    <div><b>03</b><p>부모님 댁에 따뜻한<br>한 끼를 보내고 싶은 분</p></div>
+    <div><b>04</b><p>냉동실에 든든한<br>국 하나 두고 싶은 분</p></div>
+  </div>
+</section>
+
+<!-- B04 STORY -->
+<section class="blk dark" data-type="image" data-name="04_브랜드스토리">
+  <div class="story-photo"><img src="assets/img/store_golden.jpg" alt="수원 인계동 유치회관 매장 전경"></div>
+  <div class="pad" style="padding-top:90px">
+    <p class="eyebrow">Our Story</p>
+    <h2 class="h2">1976년,<br>수원 인계동의<br><em>해장국 한 그릇</em>에서</h2>
+    <p class="lead">새벽 손님도, 늦은 밤 손님도 같은 국물을 받아 가도록<br>유치회관은 24시간 불을 끄지 않고 해장국을 끓여 왔습니다.<br>그 국물이 이제 냉동 파우치에 담겨 집으로 갑니다.</p>
+    <ul class="timeline">
+      <li><b>1976</b><p>수원 인계동에서 해장국·수육 집으로 시작</p></li>
+      <li><b>2001</b><p>‘유치회관’ 상표 공고</p><small>특허청 상표공보 공고번호 상2001-0002620</small></li>
+      <li><b>2022</b><p>유치회관 R&amp;D에서 해장국 밀키트 품목 보고</p><small>품목보고번호 20220354161-9</small></li>
+      <li style="padding-bottom:0"><b>2026</b><p>50년째, 같은 자리에서 같은 해장국을</p></li>
+    </ul>
+    <div class="founder">
+      <img src="assets/img/founder_etching.jpg" alt="유치회관 창업주">
+      <p>“어느 시간에 와도<br>같은 맛이어야 한다.”<small>유치회관 창업주</small></p>
+    </div>
+  </div>
+</section>
+
+<!-- B05 KITCHEN -->
+<section class="blk dark pad" data-type="image" data-name="05_매장주방" style="padding-top:20px">
+  <p class="eyebrow">Kitchen</p>
+  <h2 class="h2">뚝배기가 쉬지 않고<br>끓는 주방</h2>
+  <p class="lead">층층이 쌓인 뚝배기가 하루 종일 불 위로 올라갑니다.<br>매장에서 줄 서서 드시던 그 국물이 이 주방에서 나옵니다.</p>
+  <div class="split2">
+    <div class="ph"><img src="assets/img/stacks_v.jpg" alt="매장 주방에 쌓인 뚝배기"></div>
+    <div class="ph"><img src="assets/img/soup_bowl.jpg" alt="매장에서 끓여 낸 해장국"></div>
+  </div>
+  <div class="stat-row">
+    <div><b>50년</b><span>1976년부터</span></div>
+    <div><b>24시간</b><span>매장 영업</span></div>
+    <div><b>블루리본</b><span>서베이 선정 매장</span></div>
+  </div>
+</section>
+
+<!-- B07 VIDEO interview -->
+<section class="blk vblk vert" data-type="video" data-file="assets/video/유치회관해장국_사장님이야기_9x16.mp4">
+  <video src="assets/video/유치회관해장국_사장님이야기_9x16.mp4" poster="assets/video/유치회관해장국_사장님이야기_9x16.jpg" controls playsinline preload="metadata"></video>
+  <p class="cap">▶ 영상 · 유치회관 사장님이 직접 말하는 해장국 밀키트 (15초, 소리 켜고 보세요)</p>
+</section>
+
+<!-- B08 PROCESS -->
+<section class="blk cream pad" data-type="image" data-name="08_제작과정">
+  <p class="eyebrow">How it's made</p>
+  <h2 class="h2">유치회관 R&amp;D 주방에서<br><em>한 팩씩 손으로</em> 담습니다</h2>
+  <p class="lead">고기를 삶고 우거지를 데치는 것부터 파우치에 담아<br>무게를 다는 것까지, 사람 손을 거쳐 한 팩이 됩니다.</p>
+  <div class="proc">
+    <figure><img src="assets/loop/cauldron.jpg" alt="큰 솥에 고기를 삶는 모습"><figcaption><b>STEP 01</b><p>큰 솥에 고기를 삶고</p></figcaption></figure>
+    <figure><img src="assets/loop/ugeoji.jpg" alt="배추 우거지"><figcaption><b>STEP 02</b><p>배추 우거지를 데쳐</p></figcaption></figure>
+    <figure><img src="assets/loop/pack.jpg" alt="장갑 낀 손으로 고기를 파우치에 담는 모습"><figcaption><b>STEP 03</b><p>건더기를 손으로 담고</p></figcaption></figure>
+    <figure><img src="assets/loop/scale.jpg" alt="파우치를 저울에 다는 모습"><figcaption><b>STEP 04</b><p>저울에 달아 확인합니다</p></figcaption></figure>
+  </div>
+</section>
+
+<!-- B09 VIDEO montage -->
+<section class="blk vblk" data-type="video" data-file="assets/video/유치회관해장국_제작과정_16x9.mp4">
+  <video src="assets/video/유치회관해장국_제작과정_16x9.mp4" poster="assets/loop/cauldron.jpg" controls playsinline preload="metadata"></video>
+  <p class="cap">▶ 영상 · 매장에서 R&amp;D 주방, 우리 집 냄비까지 (30초)</p>
+</section>
+
+<!-- B10 INGREDIENTS -->
+<section class="blk cream" data-type="image" data-name="10_속재료" style="padding-bottom:110px">
+  <div class="pad" style="padding-bottom:60px">
+    <p class="eyebrow">Inside</p>
+    <h2 class="h2">숟가락마다<br><em>고기가 걸리는</em> 이유</h2>
+    <p class="lead">파우치 뒷면에 적힌 그대로 옮겼습니다.</p>
+  </div>
+  <div class="ing-photo"><img src="assets/img/soup_close.jpg" alt="고기와 우거지가 가득한 해장국 클로즈업" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="ing">
+    <div><span class="pct">쇠고기<small>호주산</small></span><span><h3>한 팩에 넉넉하게</h3><p>국물만 많은 간편식과 다르게, 한 팩 안에 고기가 넉넉히 들어 있습니다.</p></span></div>
+    <div><span class="pct">우거지<small>국내산</small></span><span><h3>배추잎 우거지</h3><p>푹 데친 국내산 배추 우거지가 국물 맛을 부드럽게 잡아 줍니다.</p></span></div>
+    <div><span class="pct">뼈 육수<small>국내산</small></span><span><h3>사골 · 소잡뼈 · 소마구리</h3><p>국내산 뼈로 우린 육수에 국내산 대파, 팽이버섯, 된장, 마늘, 생강을 더했습니다.</p></span></div>
+  </div>
+  <p class="note" style="padding:0 64px">※ 원재료는 제품 파우치 표시사항 기준입니다. 전체 원재료는 아래 상품정보를 확인해 주세요.</p>
+</section>
+
+<!-- B11 GIF -->
+<section class="blk vblk" data-type="gif" data-file="assets/gif/spoon.gif">
+  <video src="assets/loop/spoon.mp4" poster="assets/loop/spoon.jpg" autoplay muted loop playsinline></video>
+  <p class="cap">한 숟가락 떠 올리면 고기와 우거지가 함께 올라옵니다</p>
+</section>
+
+<!-- B12 700g -->
+<section class="blk cream2 pad" data-type="image" data-name="12_700g">
+  <p class="eyebrow">700g</p>
+  <h2 class="h2">혼자면 넉넉한 한 그릇,<br>밥 말면 <em>두 사람 몫</em></h2>
+  <div class="scale-wrap">
+    <div class="ph"><img src="assets/img/pouch_scale.jpg" alt="유치회관 해장국 파우치를 저울에 올린 모습"></div>
+    <div>
+      <div class="big-num">700<small>g</small></div>
+      <ul class="spec-list">
+        <li><span>권장 인분</span><b>1~2인분</b></li>
+        <li><span>열량</span><b>507kcal</b></li>
+        <li><span>식품유형</span><b>즉석조리식품</b></li>
+        <li><span>보관</span><b>냉동 -18℃ 이하</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- B13 COMPARE -->
+<section class="blk cream pad" data-type="image" data-name="13_매장과비교">
+  <p class="eyebrow">Honest Note</p>
+  <h2 class="h2">매장 해장국과<br>무엇이 같고, 무엇이 다를까요</h2>
+  <table class="cmp">
+    <tr><th>구분</th><th>매장 해장국</th><th>해장국 밀키트</th></tr>
+    <tr><td>국물 · 고기 · 우거지</td><td class="o">●</td><td class="o">● 그대로</td></tr>
+    <tr><td>선지</td><td class="o">● 따로 제공</td><td class="x">미포함</td></tr>
+    <tr><td>먹는 곳</td><td>수원본점<br>분당 직영점<br>야탑 직영점</td><td>우리 집 식탁</td></tr>
+  </table>
+  <div class="honest"><b>주문 전 꼭 확인해 주세요.</b><br>밀키트에는 선지가 들어 있지 않습니다. 선지는 매장에서 드실 때만 따로 나갑니다.</div>
+</section>
+
+<!-- B14 HOW TO -->
+<section class="blk cream2 pad" data-type="image" data-name="14_조리법">
+  <p class="eyebrow">How to cook</p>
+  <h2 class="h2">해동하고, 붓고,<br><em>8분</em> 끓이면 끝</h2>
+  <p class="lead">간을 맞추거나 재료를 더 넣을 필요가 없습니다.</p>
+  <div class="steps">
+    <div class="step"><div class="ph"><img src="assets/img/thaw.jpg" alt="파우치를 찬물에 담가 해동"></div><div class="tx"><span class="n">STEP 1</span><h3>봉지째 찬물 해동</h3><p>뜯지 말고 봉지째 찬물에 담가 녹여 주세요. 전날 냉장실로 옮겨 두셔도 됩니다.</p></div></div>
+    <div class="step"><div class="ph"><img src="assets/img/pot.jpg" alt="내용물을 냄비에 부은 모습"></div><div class="tx"><span class="n">STEP 2</span><h3>냄비에 붓기</h3><p>포장을 뜯어 내용물만 냄비나 뚝배기에 남김없이 부어 주세요.</p></div></div>
+    <div class="step"><div class="ph"><img src="assets/img/boil.jpg" alt="보글보글 끓는 해장국"></div><div class="tx"><span class="n">STEP 3</span><h3><span class="min">8분</span> 끓이기</h3><p>보글보글 끓어오르면 고기와 우거지가 다시 부드러워집니다.</p></div></div>
+  </div>
+  <div class="micro">
+    <div><b>냄비 · 뚝배기</b><p>내용물을 붓고 8분 가열</p></div>
+    <div><b>전자레인지 700W</b><p>전용 용기에 옮겨 담아 8분</p></div>
+  </div>
+  <div class="warn"><b>꼭 지켜 주세요</b>
+    <ul>
+      <li>한 번 해동한 제품은 다시 얼리지 마세요.</li>
+      <li>상온에 오래 두고 녹이지 마세요.</li>
+      <li>파우치째 전자레인지에 넣지 마세요.</li>
+      <li>개봉 시 파우치 절단면에 손을 베지 않게 조심하세요.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- B15 GIF pour -->
+<section class="blk vblk" data-type="gif" data-file="assets/gif/pour.gif">
+  <video src="assets/loop/pour.mp4" poster="assets/loop/pour.jpg" autoplay muted loop playsinline></video>
+  <p class="cap">해동한 파우치를 뚝배기에 붓는 모습</p>
+</section>
+
+<!-- B16 VIDEO howto -->
+<section class="blk vblk" data-type="video" data-file="assets/video/유치회관해장국_조리법_16x9.mp4">
+  <video src="assets/video/유치회관해장국_조리법_16x9.mp4" poster="assets/video/유치회관해장국_조리법_16x9.jpg" controls playsinline preload="metadata"></video>
+  <p class="cap">▶ 영상 · 택배 상자 열기부터 해동, 8분 끓이기까지 (51초)</p>
+</section>
+
+<!-- B17 TIPS -->
+<section class="blk cream" data-type="image" data-name="17_더맛있게">
+  <div class="tip-photo"><img src="assets/img/set_table.jpg" alt="해장국과 밥, 김치를 차린 한 상" style="width:100%;height:100%;object-fit:cover"></div>
+  <div class="pad" style="padding-top:80px">
+    <p class="eyebrow">Tip</p>
+    <h2 class="h2">끓인 다음,<br>이렇게 한 번 더</h2>
+    <p class="lead">파우치에도 “가열 후 파, 후추, 청양고추 등을 넣으면 더 맛있다”고 적혀 있습니다.</p>
+    <div class="tips">
+      <div><b>대파</b><p>송송 썰어 한 줌<br>국물 향이 살아나요</p></div>
+      <div><b>청양고추</b><p>반 개면 충분<br>칼칼하게</p></div>
+      <div><b>밥 한 공기</b><p>말아 드시면<br>두 사람 몫</p></div>
+    </div>
+    <p class="review-mini">“고춧가루 뿌리고 파 썰어 넣고 끓이니까 더 맛있어요.” · 구매평 중에서</p>
+    <p class="note center">※ 상차림 예시입니다. 밥, 김치, 반찬, 그릇은 상품에 포함되지 않습니다.</p>
+  </div>
+</section>
+
+<!-- B18 GIFT -->
+<section class="blk dark" data-type="image" data-name="18_선물">
+  <div class="ph" style="border-radius:0;height:560px"><img src="assets/img/packs.jpg" alt="냉동실에 정리한 유치회관 해장국 파우치"></div>
+  <div class="pad" style="padding-top:90px">
+    <p class="eyebrow">Gift</p>
+    <h2 class="h2">찾아뵙지 못하는 날엔<br><em>배송지만</em> 바꾸세요</h2>
+    <p class="lead">주문서 배송지에 받는 분 이름, 연락처, 주소를 적으면<br>그 집 냉동실로 바로 갑니다.</p>
+    <table class="gift-tbl">
+      <tr><th>받는 분</th><th>권장 수량</th><th>이유</th></tr>
+      <tr><td>부모님 댁</td><td><b>5팩</b></td><td>두 분이 여러 번 드시고, 무료배송</td></tr>
+      <tr><td>혼자 사는 자녀</td><td><b>3~5팩</b></td><td>냉동실 크기에 맞춰</td></tr>
+      <tr><td>친구 · 지인</td><td><b>2~3팩</b></td><td>부담 없이 건네는 한 끼</td></tr>
+    </table>
+    <div class="order4">
+      <div><b>01</b><p>네이버에서 ‘유치회관’ 검색, 수량 선택</p></div>
+      <div><b>02</b><p>배송지에 받는 분 이름·연락처·주소</p></div>
+      <div><b>03</b><p>메모: “냉동식품입니다. 도착하면 연락 주세요”</p></div>
+      <div><b>04</b><p>받는 분께 도착 예정일 미리 알리기</p></div>
+    </div>
+    <p class="note">※ 연락처는 받는 분 번호로 적어 주세요. 택배 연락이 받는 분께 갑니다. 주소가 두 곳이면 주문을 나눠 주세요.</p>
+  </div>
+</section>
+
+<!-- B19 VIDEO gift -->
+<section class="blk vblk vert" data-type="video" data-file="assets/video/유치회관해장국_선물보내는법_9x16.mp4">
+  <video src="assets/video/유치회관해장국_선물보내는법_9x16.mp4" poster="assets/video/유치회관해장국_선물보내는법_9x16.jpg" controls playsinline preload="metadata"></video>
+  <p class="cap">▶ 영상 · 부모님 댁에 해장국 보내는 법 (29초)</p>
+</section>
+
+<!-- B20 OPTIONS -->
+<section class="blk cream pad" data-type="image" data-name="20_구성과가격">
+  <p class="eyebrow">Options</p>
+  <h2 class="h2">몇 팩을 고를까요</h2>
+  <p class="lead">1팩 12,000원. <b style="color:var(--red)">5만원 이상이면 배송비가 없습니다.</b></p>
+  <div class="opts">
+    <div class="opt"><img src="assets/img/front_tall.jpg" alt="해장국 1팩" style="object-position:center 30%"><div class="o-tx"><h3>1팩</h3><div class="price">12,000<small>원</small></div><div class="ship">배송비 3,000원</div><p class="use">먼저 맛보고 싶을 때</p></div></div>
+    <div class="opt"><img src="assets/img/pouch_table.jpg" alt="해장국 3팩" style="object-position:center 25%"><div class="o-tx"><h3>3팩</h3><div class="price">36,000<small>원</small></div><div class="ship">배송비 3,000원</div><p class="use">1인 가구 냉동실 상비</p></div></div>
+    <div class="opt best"><span class="flag">무료배송 시작</span><img src="assets/img/set5.jpg" alt="해장국 5팩 구성 예시"><div class="o-tx"><h3>5팩</h3><div class="price">60,000<small>원</small></div><div class="ship free">무료배송</div><p class="use">부모님 댁 선물로 가장 많이</p></div></div>
+    <div class="opt"><span class="flag" style="background:var(--ink)">한 박스 가득</span><img src="assets/img/set8.jpg" alt="해장국 8팩 구성 예시"><div class="o-tx"><h3>8팩</h3><div class="price">96,000<small>원</small></div><div class="ship free">무료배송</div><p class="use">아이스박스 1개에 꽉 차는 수량</p></div></div>
+  </div>
+  <p class="note">※ 5팩·8팩 사진은 구성 예시 연출 이미지입니다. 최종 금액은 주문 화면의 옵션 가격을 확인해 주세요.</p>
+</section>
+
+<!-- B21 DELIVERY -->
+<section class="blk cream2 pad" data-type="image" data-name="21_배송보관">
+  <p class="eyebrow">Delivery</p>
+  <h2 class="h2">꽁꽁 언 채로,<br>아이스박스에 담아 보냅니다</h2>
+  <div class="ph" style="height:520px;margin-top:50px"><img src="assets/img/box_tall.jpg" alt="아이스박스 안에 담긴 냉동 해장국" style="object-position:center 35%"></div>
+  <div class="deliv">
+    <div><b>포장</b><p>아이스박스 + 아이스팩</p><small>한 박스에 8팩까지 담기고, 9팩부터는 나눠 보냅니다.</small></div>
+    <div><b>배송비</b><p>5만원 이상 무료</p><small>5만원 미만은 3,000원입니다.</small></div>
+    <div><b>받으시면</b><p>바로 냉동실로</p><small>-18℃ 이하에 보관해 주세요.</small></div>
+    <div><b>소비기한</b><p>파우치 상단 표기일까지</p><small>날짜가 빠른 팩부터 드세요.</small></div>
+  </div>
+  <p class="note">※ 유통 과정에서 변질된 제품은 구입처에서 교환해 드립니다.</p>
+</section>
+
+<!-- B22 REVIEW WALL -->
+<section class="blk cream pad" data-type="image" data-name="22_구매평">
+  <p class="eyebrow">Reviews</p>
+  <h2 class="h2">드셔 본 분들의 이야기</h2>
+  <div class="rv-head"><span class="score">4.95</span><div><div class="stars">★★★★★</div><p>스마트스토어 구매평 42건,<br>평균 별점 4.95점입니다.</p></div></div>
+  <div class="rv-tags"><span>유통기한 <b>아주 넉넉해요</b></span><span>맛 만족도 <b>맛있어요</b></span></div>
+  <div class="rv"><div class="meta"><i>★★★★★</i><span>sora******** · 26.10.29</span></div><p>원래도 유치회관 해장국을 좋아했는데 밀키트로 나와서 좋아요.</p></div>
+  <div class="rv"><div class="meta"><i>★★★★★</i><span>kshc******* · 26.10.14</span></div><p>주말에 수원에서 먹고 맛있어서 온라인으로 바로 주문해서 먹었는데 맛있네요.</p></div>
+  <div class="rv"><div class="meta"><i>★★★★★</i><span>agad***** · 26.10.08</span></div><p>수원 옆에 살아서 가끔 엄청 대기 타다가 먹고 왔는데 밀키트도 맛있네요. 고춧가루 뿌리고 파 썰어 넣고 끓이니까 더 맛있어요.</p></div>
+  <div class="rv"><div class="meta"><i>★★★★★</i><span>best**** · 26.10.27</span></div><p>지인이 식당에서 먹어보고 사다 주셨는데, 너무 맛있어서 인터넷 구매 찾아보고 주문했습니다.</p></div>
+  <div class="rv"><div class="meta"><i>★★★★★</i><span>chic****** · 26.11.01</span></div><p>매장 가서 먹어보고 맛있어서 부모님 사드렸어요. 매장처럼 선지는 없지만 고기 양 아주 많고 맛있어서 무척 좋아하셨어요.</p></div>
+  <div class="rv"><div class="meta"><i>★★★★★</i><span>eun8***** · 26.10.19</span></div><p>수원 놀러 갔다가 먹어 보고 너무 맛있어서 주문하게 됐어요. 양도 많아서 계속 재주문할 거예요. 해장으로 끝판왕입니다.</p></div>
+  <p class="note">※ 구매자 아이디 일부는 가렸고, 문장은 맞춤법만 다듬었습니다.</p>
+</section>
+
+<!-- B23 FAQ -->
+<section class="blk cream2 pad" data-type="image" data-name="23_FAQ">
+  <p class="eyebrow">FAQ</p>
+  <h2 class="h2">자주 묻는 질문</h2>
+  <div class="faq">
+    <div><h3>한 팩이면 몇 명이 먹나요?</h3><p>700g, 1~2인분입니다. 혼자 드시면 넉넉한 한 그릇, 밥을 곁들이면 두 분이 나눠 드시기 좋습니다.</p></div>
+    <div><h3>매장 해장국과 똑같나요?</h3><p>국물, 고기, 우거지는 같고 선지만 빠집니다. 선지는 매장에서 드실 때 따로 나갑니다.</p></div>
+    <div><h3>뜨거운 물로 빨리 녹여도 되나요?</h3><p>파우치 안내는 찬물 해동입니다. 여유가 있다면 전날 냉장실로 옮겨 두시는 게 가장 편합니다.</p></div>
+    <div><h3>해동했는데 오늘 못 먹을 것 같아요.</h3><p>다시 얼리지 말아 주세요. 드실 만큼만 꺼내 해동하시길 권합니다.</p></div>
+    <div><h3>주문자와 받는 사람이 달라도 되나요?</h3><p>됩니다. 배송지에 받는 분 이름, 연락처, 주소를 적으시면 그 주소로 보내드립니다.</p></div>
+    <div><h3>어르신 혼자 끓이기 어렵지 않을까요?</h3><p>해동한 내용물을 냄비에 붓고 8분 끓이면 됩니다. 간을 맞추거나 재료를 더 넣을 필요가 없습니다.</p></div>
+  </div>
+</section>
+
+<!-- B24 PRODUCT INFO -->
+<section class="blk cream pad" data-type="image" data-name="24_상품정보">
+  <p class="eyebrow">Product Info</p>
+  <h2 class="h2" style="font-size:54px">상품 정보 제공 고시</h2>
+  <table class="info">
+    <tr><th>제품명</th><td>유치회관 해장국</td></tr>
+    <tr><th>식품유형</th><td>즉석조리식품 (가열하여 섭취하는 냉동식품)</td></tr>
+    <tr><th>내용량 · 열량</th><td>700g (507kcal), 1~2인분</td></tr>
+    <tr><th>품목보고번호</th><td>20220354161-9</td></tr>
+    <tr><th>제조원 · 소재지</th><td>유치회관 알앤디(R&amp;D)<br>경기도 수원시 팔달구 효원로292번길 66, 1층 (인계동)</td></tr>
+    <tr><th>원재료명 및 함량</th><td>정제수, 쇠고기 17.41%(호주산), 배추잎[우거지] 5.8%(국내산), 육수[정제수, 사골(국내산), 소잡뼈(국내산), 소마구리(국내산)], 대파(국내산), 팽이버섯, 복합조미식품, 된장, 마늘, 생강, L-글루탐산나트륨(향미증진제)</td></tr>
+    <tr><th>알레르기 유발물질</th><td>대두, 밀, 쇠고기, 조개류(굴) 함유<br>이 제품은 알류, 우유, 메밀, 땅콩, 고등어, 게, 새우, 돼지고기, 복숭아, 토마토, 아황산류, 호두, 닭고기, 오징어, 잣을 사용한 제품과 같은 제조시설에서 제조하고 있습니다.</td></tr>
+    <tr><th>보관방법</th><td>냉동보관 (-18℃ 이하)</td></tr>
+    <tr><th>소비기한</th><td>파우치 상단 표기일까지</td></tr>
+    <tr><th>포장재질</th><td>폴리프로필렌(PP)</td></tr>
+    <tr><th>조리방법</th><td>봉지째 찬물 해동 → 내용물만 냄비에 담아 8분 가열<br>전자레인지(700W)는 전용 용기에 옮겨 담아 8분</td></tr>
+    <tr><th>소비자상담</th><td>031-224-6275 · 부정·불량식품 신고 국번없이 1399</td></tr>
+  </table>
+  <div class="official"><img src="assets/img/official.jpg" alt="유치회관 공식 판매처 안내"></div>
+</section>
+
+<!-- B25 CLOSING -->
+<section class="blk closing" data-type="image" data-name="25_마무리">
+  <div class="por"><img src="assets/img/founder_poster.jpg" alt="유치회관 창업주 일러스트"></div>
+  <h2>50년 끓인 국물,<br><em>오늘 저녁</em> 냉동실에</h2>
+  <p class="lead" style="color:#d8cdbd">먹고 싶은 날 꺼내서 8분.<br>수원까지 가지 않아도 되는 유치회관 한 그릇입니다.</p>
+  <div class="search"><i>N</i>유치회관 밀키트</div>
+  <div class="chips"><span>700g · 1~2인분</span><span>해동 후 8분</span><span>5만원 이상 무료배송</span><span>냉동 -18℃</span></div>
+</section>
+
+</main>
+<script>
+// 블록 번호 라벨: 주소 끝에 ?label 을 붙였을 때만 표시
+if(location.search.includes('label'))document.querySelectorAll('.blk').forEach((b,i)=>{
+  const l=document.createElement('span');l.className='blk-label';
+  l.textContent=String(i+1).padStart(2,'0')+' · '+({image:'이미지',gif:'GIF',video:'동영상'}[b.dataset.type]);
+  b.appendChild(l);
+});
+if(location.search.includes('export'))document.body.classList.add('export');
+</script>
+</body>
+</html>
